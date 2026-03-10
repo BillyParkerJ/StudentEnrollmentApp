@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../StudentEnrollment.Data/StudentEnrollment.Data.csproj" />
+  <Project Path="StudentEnrollment.Api/StudentEnrollment.Api.csproj" />
+</Solution>
